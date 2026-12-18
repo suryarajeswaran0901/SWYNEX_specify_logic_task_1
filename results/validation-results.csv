@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Normal input,y=1,y=1,PASS,results/sim-log.txt
+V02,Missing or empty input,y=x,y=x,PASS,results/sim-log.txt
+V03,Constraint violation,REJECTED,REJECTED,PASS,results/sim-log.txt

@@ -41,7 +41,7 @@ Run from the project folder:
 
 Test cases V01 to V03 are synthetic, defined inside tb.v.
 
-![Waveform](results/waveform.png)
+![Waveform](/results/waveform.png)
 
 In the waveform, y goes high at T8 (first pulse) and at V01 (last pulse). The red x values at the end are the missing-input test V02.
 
